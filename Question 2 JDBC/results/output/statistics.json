@@ -1,0 +1,50 @@
+{
+  "JDBC Request" : {
+    "transaction" : "JDBC Request",
+    "sampleCount" : 7809021,
+    "errorCount" : 199,
+    "errorPct" : 0.002548335,
+    "meanResTime" : 0.7592426758744276,
+    "medianResTime" : 0.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 40974.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 2.0,
+    "throughput" : 13015.295305906118,
+    "receivedKBytesPerSec" : 3266.5340757987033,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 7809021,
+    "errorCount" : 199,
+    "errorPct" : 0.002548335,
+    "meanResTime" : 0.7592426758744276,
+    "medianResTime" : 0.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 40974.0,
+    "pct1ResTime" : 1.0,
+    "pct2ResTime" : 1.0,
+    "pct3ResTime" : 2.0,
+    "throughput" : 13015.295305906118,
+    "receivedKBytesPerSec" : 3266.5340757987033,
+    "sentKBytesPerSec" : 0.0
+  },
+  "Transaction Controller" : {
+    "transaction" : "Transaction Controller",
+    "sampleCount" : 0,
+    "errorCount" : 0,
+    "errorPct" : "NaN",
+    "meanResTime" : "NaN",
+    "medianResTime" : "NaN",
+    "minResTime" : 9.223372036854776E18,
+    "maxResTime" : -9.223372036854776E18,
+    "pct1ResTime" : "NaN",
+    "pct2ResTime" : "NaN",
+    "pct3ResTime" : "NaN",
+    "throughput" : 0.0,
+    "receivedKBytesPerSec" : 0.0,
+    "sentKBytesPerSec" : 0.0
+  }
+}
